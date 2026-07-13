@@ -17,7 +17,7 @@
 
 **MuseBench** is a comprehensive benchmark for evaluating multimodal large language models on expert-level audiovisual arts understanding. It spans four artistic domains with 4K Q&A requiring stylistic vocabulary, cultural priors, and grounded audiovisual inference.
 
-[Paper](https://arxiv.org/abs/2606.30026) | [Project Page](https://yuxuanfanorion.github.io/musebench.github.io/)
+[Paper](https://arxiv.org/abs/2606.30026) | [Project Page](https://musebench.github.io/)
 
 [**Highlights**](#highlights) · [**Benchmark**](#benchmark-overview) · [**Evaluation**](#evaluation) · [**Metrics**](#metrics) · [**Citation**](#citation)
 
